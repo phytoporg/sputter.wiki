@@ -2,7 +2,7 @@
 
 ## Point 1: It's just how I want to work
 
-I'm lucky enough to have a rad and fulfilling job as a gameplay engineer at a major games studio. I get to serve a community I deeply care about and work with a whole bunch of people I've admired from afar for a really long time. It's some kinda miracle that I've landed where I'm at and younger me would be beyond ecstatic to know where my career has taken me.
+I'm lucky enough to have a rad and fulfilling job as a gameplay engineer at a major games studio. I get to serve a community I deeply care about and work with a whole bunch of people I've admired from afar for a really long time. It's some kinda miracle that I've landed where I'm at and younger me would be ecstatic to know where my career has taken me.
 
 Like many sizable AAA games teams we're using a well established, industry-standard game engine to do our work. I appreciate the value of that decision in my day-to-day tasks and understand that, despite whatever pain points we encounter, the project has benefited tremendously from not having to bootstrap foundational tech and software from the ground-up.
 
