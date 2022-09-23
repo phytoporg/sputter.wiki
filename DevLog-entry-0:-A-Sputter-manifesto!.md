@@ -1,3 +1,7 @@
+# On building from scratch
+
+## Point 1: It's just how I want to work
+
 I'm lucky enough to have a rad and fulfilling job as a gameplay engineer at a major games studio. I get to serve a community I deeply care about and work with a whole bunch of people I've admired from afar for a really long time. It's some kinda miracle that I've landed where I'm at and younger me would be beyond ecstatic to know where my career has taken me.
 
 Like many sizable AAA games teams we're using a well established, industry-standard game engine to do our work. I appreciate the value of that decision in my day-to-day tasks and understand that, despite whatever pain points we encounter, the project has benefited tremendously from not having to bootstrap foundational tech and software from the ground-up.
@@ -6,8 +10,17 @@ However!
 
 I'm a programmer first. My foray into coding started pretty young, and at a time when that was unusual and resources were scarce (I'm getting old I guess). What kept me going and maintained my interest in software development was the dream that I could one day make games, and the more I explored, the more I fell in love with learning about all of the nitty-gritties that go into making them `Tick()`.
 
-I like writing real code that does real things. I like algorithms and data structures, I like thinking about memory management and solving interesting problems. I love having a complete mental model of the code base I'm working with.
+I like writing real code that does real things. I like algorithms and data structures, I like thinking about memory management and solving interesting problems. I love having a complete mental model of the code base I'm working with, and I like feeling like I'm improving my core competency as a software engineer by writing lots of code and trying to be thoughtful about it.
 
 In the past I've tried starting up side projects in Unreal, in Unity, in Godot and each time I felt a bit robbed of the chance to make basic decisions about how I wanted to do things. The OSS engines which theoretically offer more control and customization take ages to compile and the time spent acquainting myself with their general-purpose functional components is time I'd rather spend writing simpler versions that I can quickly grok and debug myself. The friction that comes with having to spelunk through code paths that are completely unrelated to my own use cases and requirements is a big source of frustration for me.
+
+I completely understand that going this route is going to take a lot more time compared to leveraging others' work, but I've found in the past that it's difficult for me to maintain motivation on a project when I'm not doing a lot of the technical legwork myself. Finishing gamedev side projects has been elusive for me, and I'm really hoping that removing this kind of friction will help, alongside a few other guidelines I've put in place for this project:
+- [Build the engine with a specific game in mind](https://geometrian.com/programming/tutorials/write-games-not-engines/).
+- Keep the scope of the target game *really* small.
+- Figure out how to make something polished and compelling within the scope of my existing skill set.
+
+Only time will tell if this works out I suppose, though I'm encouraged so far!
+
+## Point 2: Determinism-first
 
 TO BE CONTINUED...
