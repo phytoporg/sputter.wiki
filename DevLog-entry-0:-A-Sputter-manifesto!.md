@@ -8,7 +8,7 @@ Like many sizable AAA games teams we're using a well established, industry-stand
 
 However!
 
-I'm a programmer first. My foray into coding started pretty young, and at a time when that was unusual and resources were scarce (I'm getting old I guess). What kept me going and maintained my interest in software development was the dream that I could one day make games, and the more I explored, the more I fell in love with learning about all of the nitty-gritties that go into making them `Tick()`.
+I'm a programmer first. My foray into coding started pretty young, and at a time when that was unusual and resources were scarce (I'm getting old I guess). What kept me going and what maintained my interest in software development was the dream that I could one day make games, and the more I explored, the more I fell in love with learning about all of the nitty-gritties that go into making them `Tick()`. It's that drive which inspired me to go down technical rabbit-holes that have been deeply rewarding over the course of my academic and professional careers.
 
 I like writing real code that does real things. I like algorithms and data structures, I like thinking about memory management and solving interesting problems. I love having a complete mental model of the code base I'm working with, and I like feeling like I'm improving my core competency as a software engineer by writing lots of code and trying to be thoughtful about it.
 
