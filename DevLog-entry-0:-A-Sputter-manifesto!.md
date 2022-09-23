@@ -29,4 +29,8 @@ A few quick and final notes on this topic and the state of the code base at the 
 
 ## Point 2: Determinism-first
 
-TO BE CONTINUED...
+TODO
+
+# PaddleArena: finding the intersection between Pong and fighting games
+
+TODO
