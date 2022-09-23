@@ -16,7 +16,7 @@ In the past I've tried starting up side projects in Unreal, in Unity, in Godot a
 
 I completely understand that going this route is going to take a lot more time compared to leveraging others' work, but I've found in the past that it's difficult for me to maintain motivation on a project when I'm not doing a lot of the technical legwork myself. Finishing gamedev side projects has been elusive for me, and I'm really hoping that removing this kind of friction will help, alongside a few other guidelines I've put in place for this project:
 - [Build the engine with a specific game in mind](https://geometrian.com/programming/tutorials/write-games-not-engines/).
-- Keep the scope of the target game *really* small.
+- When starting from scratch, keep the scope of the target game *really* small. Scope up once the foundations are laid out.
 - Figure out how to make something polished and compelling within the scope of my existing skill set.
 
 Only time will tell if this works out I suppose, though I'm encouraged so far!
