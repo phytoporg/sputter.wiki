@@ -21,7 +21,7 @@ I completely understand that going this route is going to take a lot more time c
 - When starting from scratch, keep the scope of the target game *really* small. Scope up once the foundations are laid out and engine development can be more iterative.
 - Figure out how to make something polished and compelling within the scope of my existing skill set. I'm not an artist, and I won't pretend to be.
 
-Only time will tell if this works out I suppose, though I'm encouraged so far!
+Only time will tell if this works out I suppose, though I'm encouraged so far by what's been gradual but meaningful progress!
 
 ## Point 2: Determinism-first
 
