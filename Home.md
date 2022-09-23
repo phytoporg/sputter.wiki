@@ -4,7 +4,7 @@ For more details, see the TODO in the project root. This list just captures immi
 
 Current high-level goal: **Proper menu and game loop flow via menus and scenes**
 
-- [ ] Render centered text in buttons using `VolumetricTextRenderer`
+- [x] Render centered text in buttons using `VolumetricTextRenderer`
 - [ ] Support for button press, button release
 - [ ] Support for disabling buttons
 - [ ] Button release drives transition from `MainMenuScene` to `GameScene`
