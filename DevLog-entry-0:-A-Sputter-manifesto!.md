@@ -1,6 +1,6 @@
 At the risk of writing a whole bunch of self-indulgent drivel, I wanted to start the dev log by talking a bit about my goals and motivation for this project. So, here goes!
 
-# On building from scratch
+# Sputter as an engine: On building from scratch
 
 ## Point 1: It's just how I want to work
 
@@ -22,6 +22,10 @@ I completely understand that going this route is going to take a lot more time c
 - Figure out how to make something polished and compelling within the scope of my existing skill set. I'm not an artist, and I won't pretend to be.
 
 Only time will tell if this works out I suppose, though I'm encouraged so far by what's been gradual but meaningful progress!
+
+A few quick and final notes on this topic and the state of the code base at the time of this writing, in case anyone decides to have a look around or even contribute: 
+- I started work on this repo well before adopting a "from scratch" approach, so there are a few third-party dependencies. I do intend to eventually replace them with home-grown alternatives.
+- I encountered the [Handmade Network](https://handmade.network/) a few months back. After absorbing way too many hours of member content, I was left questioning a lot of practices that I've held dear for quite some time. I've since been using Sputter as an outlet for experimenting with different paradigms and patterns, which has been awesome and thought-provoking, but has also created a bit of a mess. My focus right now is on completing a game, but once I'm satisfied with the state of the game itself I expect to either throw this whole codebase away and start anew or take on an ambitious refactoring adventure.
 
 ## Point 2: Determinism-first
 
