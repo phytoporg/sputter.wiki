@@ -1,3 +1,5 @@
+At the risk of writing a whole bunch of self-indulgent drivel, I wanted to start the dev log by talking a bit about my goals and motivation for this project. So, here goes!
+
 # On building from scratch
 
 ## Point 1: It's just how I want to work
