@@ -38,3 +38,7 @@ There are of course games that have accomplished this inside of Unreal and Unity
 I've probably already written too many words for a single devlog post so far so I'll just keep this brief: I love fighting games, and Pong is a nice, achievable project for bootstrapping an engine.
 
 Intentional FG/Pong hybrids are not a new thing (see: [Windjammers 2](https://store.steampowered.com/app/1114290/Windjammers_2/)), but I still like the challenge of distilling the best parts of fighting games into a very simple gameplay format. I don't want this project to just be an exercise in "build a game, any game." I'd like to figure out how to achieve what it is I love so much about fighting games in the first place, which is the real and intimate human connection between opponents. When combat is implemented well, it's a conversation between the folks engaged in that combat. There's a certain intimacy that comes with that glimpse into your opponent's mind, strategy and emotional state. It's a beautiful thing, and Pong seems like a reasonable place to start exploring that kind of meaningful inter-player interaction as a primary tenet of a game's design.
+
+# lol thanks
+
+If you've gotten this far, thanks for wading through my braindump! I really wanted to put my core motivations for this project to text, if for no other reason to have a place to look whenever those inevitable moments come when it needs refreshing. For what it's worth, I'll try and keep future updates succinct and focused on the actual game's progress!
