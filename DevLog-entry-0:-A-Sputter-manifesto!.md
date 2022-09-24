@@ -29,7 +29,9 @@ A few quick and final notes on this topic and the state of the code base at the 
 
 ## Point 2: Determinism-first
 
-TODO
+Part of the difficulty of using established engines for the sorts of projects I'm interested in is that none of them (that I could find, anyway) were built with strict determinism in mind. When I say "strict determinism" I mean bit-level consistency in simulation state across machines and architectures for lock-step multiplayer implementations. I could opt to rely on IEEE standards for floating point representation, but I'm averse to the class of debugging nightmares highlighted in [Glenn Fiedler's excellent blog post on the topic](https://gafferongames.com/post/floating_point_determinism/). So, I want to work in an engine where fixed point numerical representation is a real option across all of the relevant subsystems.
+
+There are of course games that have accomplished this inside of Unreal and Unity, and there's a [great-looking rollback netcode plugin for Godot](https://www.snopekgames.com/tutorial/2022/rollback-netcode-godot-part-2-getting-started-godot-rollback-netcode-addon), but at that point I'm back in the territory of having to conform to larger, generalized frameworks, and that's just not what I want out of my hobby projects.
 
 # PaddleArena: finding the intersection between Pong and fighting games
 
