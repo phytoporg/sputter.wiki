@@ -2,7 +2,7 @@
 
 For more details, see the TODO in the project root. This list just captures imminent or currently-in-progress work!
 
-Current high-level goal: **Proper end-to-end game loop flow via menus and scenes**
+## **Proper end-to-end game loop flow via menus and scenes**
 
 - [x] Render centered text in buttons using `VolumetricTextRenderer`
 - [x] Support for button press, button release
