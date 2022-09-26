@@ -14,5 +14,7 @@ For more details, see the TODO in the project root. This list just captures immi
 - [ ] Modal pause menu can transition from `GameScene` to `MainMenuScene`
 - [ ] Modal pause menu can restart game
 
+## Next: **Smooth out game feel and game loop timing**
+
 # Completed high-level goals
 See TODO file at the project root for everything not captured here
