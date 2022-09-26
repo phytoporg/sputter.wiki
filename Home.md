@@ -8,7 +8,8 @@ Current high-level goal: **Proper end-to-end game loop flow via menus and scenes
 - [x] Support for button press, button release
 - [x] Support for disabling buttons
 - [x] Button release drives transition from `MainMenuScene` to `GameScene`
-- [ ] Game completion transitions back to `MainMenuScene`
+- [x] Game completion transitions back to `MainMenuScene`
+- [x] Game can pause
 - [ ] Game supports modal pause menu
 - [ ] Modal pause menu can transition from `GameScene` to `MainMenuScene`
 - [ ] Modal pause menu can restart game
