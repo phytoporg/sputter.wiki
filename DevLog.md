@@ -1,2 +1,2 @@
 # Entries
-[[First entry: A Sputter manifesto!]]
+[[DevLog entry 0: A Sputter manifesto!]]
