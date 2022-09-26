@@ -15,3 +15,4 @@ For more details, see the TODO in the project root. This list just captures immi
 - [ ] Modal pause menu can restart game
 
 # Completed high-level goals
+See TODO file at the project root for everything not captured here
