@@ -1,11 +1,17 @@
-# Running TODO list
-
+# Current high-level goal
 ## **Refine game feel, mechanics**
 - [ ] Proper serve mechanic
 - [ ] A reasonable AI implementation
 - [ ] More control over ball trajectory
+- [ ] Tuning for difficulty and precision (paddle size, ball speed)
 
-## Next: **Contiguous, fixed-memory game state**
+# Next high-level goal
+## **Contiguous, fixed-memory game state**
+- [ ] Separate game instance from game scene
+- [ ] Define generic allocator interface
+- [ ] Implement fixed-memory allocators for *all* game instance objects
+- [ ] ECS components are all POD data
+- [ ] All game instance memory lives in GameState + ECS components
 
 # Completed high-level goals
 
