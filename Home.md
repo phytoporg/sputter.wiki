@@ -1,9 +1,10 @@
 # Current high-level goal
-## **Refine game feel, mechanics**
+## **Refine game feel, mechanics, glaring bugs**
 - [ ] Proper serve mechanic
 - [ ] A reasonable AI implementation
 - [ ] More control over ball trajectory
 - [ ] Tuning for difficulty and precision (paddle size, ball speed)
+- [ ] Fix font rendering bugs (' ' -> '!', 'D' contours)
 
 # Next high-level goal
 ## **Contiguous, fixed-memory game state**
