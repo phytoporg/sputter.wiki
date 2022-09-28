@@ -9,7 +9,7 @@
 
 # Completed high-level goals
 
-## **Proper end-to-end game loop flow via menus and scenes**
+## **Proper end-to-end game loop flow**
 - [x] Render centered text in buttons using `VolumetricTextRenderer`
 - [x] Support for button press, button release
 - [x] Support for disabling buttons
