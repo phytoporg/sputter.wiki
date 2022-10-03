@@ -6,7 +6,7 @@
 - [x] Support for dash
 - [ ] Dash tuning
 - [x] Tuning for difficulty and precision (paddle size, ball speed)
-- [x] Fix font rendering bugs (' ' -> '!', 'D' contours)
+- [ ] Fix font rendering bugs (' ' -> '!', 'D' contours)
 
 # Next high-level goal
 ## **Contiguous, fixed-memory game state**
