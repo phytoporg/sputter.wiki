@@ -3,8 +3,9 @@
 - [x] Proper serve mechanic
 - [ ] A reasonable AI implementation
 - [ ] More control over ball trajectory
-- [ ] Tuning for difficulty and precision (paddle size, ball speed)
-- [ ] Fix font rendering bugs (' ' -> '!', 'D' contours)
+- [ ] Support for dash
+- [x] Tuning for difficulty and precision (paddle size, ball speed)
+- [x] Fix font rendering bugs (' ' -> '!', 'D' contours)
 
 # Next high-level goal
 ## **Contiguous, fixed-memory game state**
