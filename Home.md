@@ -1,10 +1,9 @@
 # Current high-level goal
 ## **Refine game feel, mechanics, glaring bugs**
 - [x] Proper serve mechanic
-- [ ] A reasonable AI implementation
-- [ ] More control over ball trajectory
+- [x] A reasonable AI implementation
+- [x] More control over ball trajectory
 - [x] Support for dash
-- [ ] Dash tuning
 - [x] Tuning for difficulty and precision (paddle size, ball speed)
 - [ ] Fix font rendering bugs (' ' -> '!', 'D' contours)
 
