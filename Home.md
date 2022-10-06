@@ -7,9 +7,8 @@
 - [ ] All game instance memory lives in GameState + ECS components
 
 # Next high-level goal
-## Reliable UDP implementation
-- [ ] Socket abstraction
-- [ ] Come up with a plan based on [these posts](https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/)
+## Rollback and Synctest
+- [ ] No plan yet
 
 # Completed high-level goals
 ## **Refine game feel, mechanics, glaring bugs**
