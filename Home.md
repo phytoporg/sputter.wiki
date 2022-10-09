@@ -1,6 +1,6 @@
 # Current high-level goal
 ## **Contiguous, fixed-memory game state**
-- [ ] Separate game instance from game scene
+- [x] Separate game instance from game scene
 - [ ] Define generic allocator interface
 - [ ] Implement fixed-memory allocators for *all* game instance objects
 - [ ] ECS components are all POD data
