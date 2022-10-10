@@ -1,13 +1,17 @@
 # Current high-level goal
 ## **Contiguous, fixed-memory game state**
 - [x] Separate game instance from game scene
-- [ ] Implement fixed-memory allocators for *all* game instance objects
+- [x] All game object data lives in linear allocator
 - [ ] ECS components are all POD data
 - [ ] All game instance memory lives in GameState + ECS components
 
 # Next high-level goal
 ## Rollback and Synctest
-- [ ] No plan yet
+- [ ] Factor out input controllers from game instance (includes AI)
+- [ ] Drive game loop tick purely on current state and input
+- [ ] Maintain circular buffer of serialized state frames
+- [ ] Debug controls allow for stepping back, forward through circular buffer
+- [ ] TODO: Synctest
 
 # Completed high-level goals
 ## **Refine game feel, mechanics, glaring bugs**
