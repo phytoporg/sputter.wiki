@@ -1,11 +1,4 @@
 # Current high-level goal
-## **Contiguous, fixed-memory game state**
-- [x] Separate game instance from game scene
-- [x] All game object data lives in linear allocator
-- [ ] ECS components are all POD data
-- [ ] All game instance memory lives in GameState + ECS components
-
-# Next high-level goal
 ## Rollback and Synctest
 - [ ] Factor out input controllers from game instance (includes AI)
 - [ ] Drive game loop tick purely on current state and input
@@ -13,7 +6,16 @@
 - [ ] Debug controls allow for stepping back, forward through circular buffer
 - [ ] TODO: Synctest
 
+# Next high-level goal
+## TBD
+
 # Completed high-level goals
+## **Rollback-friendly game state representation and serialization**
+- [x] Separate game instance from game scene
+- [x] All game object data lives in linear allocator
+- [x] ECS components are all POD data
+- [x] All rollback state is serializable
+
 ## **Refine game feel, mechanics, glaring bugs**
 - [x] Proper serve mechanic
 - [x] A reasonable AI implementation
