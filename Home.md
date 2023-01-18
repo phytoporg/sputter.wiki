@@ -7,7 +7,7 @@
 - [ ] TODO: Synctest
 
 # Next high-level goal
-## Netplay (details TBD)
+## P2P Netplay (details TBD)
 
 # Completed high-level goals
 ## **Rollback-friendly game state representation and serialization**
