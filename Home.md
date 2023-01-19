@@ -2,9 +2,9 @@
 ## Rollback and Synctest
 - [ ] Factor out input controllers from game instance (includes AI)
 - [ ] Drive game loop tick purely on current state and input
-- [ ] Maintain circular buffer of serialized state frames
+- [x] Maintain circular buffer of serialized state frames
 - [ ] Debug controls allow for stepping back, forward through circular buffer
-- [ ] TODO: Synctest
+- [ ] Synctest with frame checksum validation
 
 # Next high-level goal
 ## P2P Netplay (details TBD)
